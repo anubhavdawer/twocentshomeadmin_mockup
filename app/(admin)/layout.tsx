@@ -24,7 +24,7 @@ export default function AdminLayout({
       <aside className="w-64 border-r border-border bg-sidebar flex flex-col">
         <div className="p-6 border-b border-sidebar-border">
           <h1 className="text-xl font-semibold text-sidebar-foreground">
-            Marketplace
+            twocentshomes preview
           </h1>
           <p className="text-sm text-muted-foreground">Admin Dashboard</p>
         </div>

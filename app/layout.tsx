@@ -7,8 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Admin Dashboard - Marketplace',
-  description: 'Internal marketplace admin dashboard',
+  title: 'Admin Dashboard - twocentshomes preview',
+  description: 'admin dashboard for twocentshomes preview',
   generator: 'v0.app',
   icons: {
     icon: [
